@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   standard:
-    uses: bounded-systems/.github/.github/workflows/repo-standard.yml@1716efd3a3cc81ba97e0ff2be0f9a0a0ebd6574c
+    uses: bounded-systems/.github/.github/workflows/repo-standard.yml@b3ad3fa33253ac7bce0d34ba11a0841accfc143e
     with:
       security: true
       test: true
