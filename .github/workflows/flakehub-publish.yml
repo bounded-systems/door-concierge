@@ -18,4 +18,4 @@ concurrency:
 
 jobs:
   publish:
-    uses: bounded-systems/.github/.github/workflows/repo-flake-publish.yml@1716efd3a3cc81ba97e0ff2be0f9a0a0ebd6574c
+    uses: bounded-systems/.github/.github/workflows/repo-flake-publish.yml@76dc849bcf193985edafb7efabe3e91a21c2601d
