@@ -25,6 +25,6 @@ Each is a PINNED input and a generated mirror, kept honest by the `*-mirror` che
 | Dir | Pinned input | Bump |
 |---|---|---|
 | `lib/{runtime,concierge}.ts` | [`door-kit`](https://github.com/bounded-systems/door-kit) `@a3ae40e` | `nix flake update door-kit` + `nix run .#sync-door-kit` |
-| `guest-room/` | [`guest-room`](https://github.com/bounded-systems/guest-room) `@5bc85b6` | `nix flake update guest-room` + `nix run .#sync-guest-room` |
+| `guest-room/` | [`guest-room`](https://github.com/bounded-systems/guest-room) `@46333d0` | `nix flake update guest-room` + `nix run .#sync-guest-room` |
 
 _Extracted from claude-box `concierged.ts` — decomposition epic `prx-ii01`, card 2 (the last door)._
